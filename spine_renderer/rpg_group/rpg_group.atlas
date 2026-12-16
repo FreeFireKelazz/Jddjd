@@ -1,0 +1,433 @@
+rpg_group.png
+	size: 2047, 1997
+	filter: Linear, Linear
+	pma: true
+	scale: 0.4
+A_Arm_L_2
+	bounds: 79, 1866, 67, 88
+	rotate: 90
+A_Arm_R
+	bounds: 705, 1915, 52, 180
+	offsets: 0, 0, 60, 184
+	rotate: 90
+A_Body
+	bounds: 611, 1419, 155, 423
+	offsets: 0, 0, 158, 423
+	rotate: 90
+A_Cloth_1
+	bounds: 926, 1213, 172, 299
+	offsets: 87, 0, 259, 302
+	rotate: 90
+A_Cloth_2
+	bounds: 371, 1585, 141, 292
+	rotate: 90
+A_Cloth_3
+	bounds: 1680, 1800, 87, 137
+	offsets: 4, 5, 91, 142
+	rotate: 90
+A_Hair_1
+	bounds: 1756, 1954, 42, 57
+	rotate: 90
+A_Hair_2
+	bounds: 51, 1936, 45, 101
+	offsets: 0, 1, 47, 102
+	rotate: 90
+A_Hair_B
+	bounds: 1035, 1386, 165, 190
+	offsets: 0, 8, 165, 198
+	rotate: 90
+A_Hat_1
+	bounds: 1, 1278, 232, 165
+	offsets: 0, 3, 232, 168
+A_Hat_2
+	bounds: 531, 1842, 137, 75
+A_Head
+	bounds: 1195, 1899, 60, 61
+	rotate: 90
+A_Weapon
+	bounds: 1, 165, 358, 391
+	rotate: 90
+BG_B
+	bounds: 488, 449, 636, 303
+	offsets: 0, 0, 643, 303
+BG_Eff_1_1
+	bounds: 931, 1966, 30, 36
+	offsets: 30, 23, 136, 65
+	rotate: 90
+BG_Eff_1_2
+	bounds: 1716, 1888, 136, 65
+BG_Eff_2
+	bounds: 1853, 1887, 136, 65
+BG_F
+	bounds: 1496, 699, 436, 285
+Chain
+	bounds: 1408, 1192, 168, 391
+	rotate: 90
+Feather_1
+	bounds: 747, 1970, 26, 32
+	rotate: 90
+Feather_2
+	bounds: 1033, 1964, 32, 33
+	rotate: 90
+H_Arm_L
+	bounds: 1165, 998, 193, 403
+	rotate: 90
+H_Body_2
+	bounds: 1230, 1960, 44, 36
+H_Body_3
+	bounds: 780, 1969, 35, 27
+	offsets: 0, 0, 35, 30
+H_Cloth_1
+	bounds: 1257, 1898, 58, 184
+	rotate: 90
+H_Cloth_2
+	bounds: 799, 1712, 139, 118
+	offsets: 0, 0, 143, 118
+H_Hair_1
+	bounds: 939, 1711, 122, 119
+H_Hair_2
+	bounds: 354, 1925, 48, 134
+	rotate: 90
+H_Hair_B_1
+	bounds: 713, 1250, 168, 212
+	offsets: 0, 7, 168, 219
+	rotate: 90
+H_Head
+	bounds: 142, 1757, 101, 120
+	offsets: 0, 1, 101, 121
+	rotate: 90
+H_Horn_2
+	bounds: 1944, 1953, 61, 43
+H_Leg
+	bounds: 1226, 1379, 170, 186
+	rotate: 90
+H_Mouth
+	bounds: 69, 1985, 18, 11
+H_Veil_1
+	bounds: 672, 1047, 202, 222
+	offsets: 0, 80, 202, 302
+	rotate: 90
+H_Veil_2
+	bounds: 432, 810, 236, 413
+	offsets: 0, 0, 240, 413
+	rotate: 90
+H_body_1
+	bounds: 1, 828, 230, 430
+	rotate: 90
+H_eye
+	bounds: 153, 1934, 78, 45
+	offsets: 0, 0, 78, 48
+I_Arm_R_1
+	bounds: 1, 1080, 174, 319
+	rotate: 90
+I_Arm_R_2
+	bounds: 290, 1422, 162, 320
+	rotate: 90
+I_Body_1
+	bounds: 1569, 985, 430, 194
+I_Body_2
+	bounds: 1, 524, 285, 486
+	offsets: 253, 0, 538, 486
+	rotate: 90
+I_Cloth_2
+	bounds: 895, 1013, 199, 269
+	offsets: 0, 7, 199, 276
+	rotate: 90
+I_Eff
+	bounds: 234, 1255, 166, 250
+	offsets: 12, 0, 178, 260
+	rotate: 90
+I_Eye
+	bounds: 1, 1869, 77, 66
+I_Hair_1
+	bounds: 1664, 1675, 123, 171
+	offsets: 0, 9, 127, 188
+	rotate: 90
+I_Hair_2
+	bounds: 1800, 1180, 180, 246
+	rotate: 90
+I_Hair_B
+	bounds: 1051, 1552, 146, 183
+	offsets: 0, 1, 146, 184
+	rotate: 90
+I_Head
+	bounds: 1226, 1201, 181, 177
+	offsets: 0, 0, 181, 194
+I_Light
+	bounds: 1402, 1957, 39, 76
+	offsets: 4, 0, 43, 76
+	rotate: 90
+I_Mouth
+	bounds: 216, 1980, 16, 26
+	rotate: 90
+J_Arm_L
+	bounds: 851, 1831, 77, 244
+	offsets: 0, 0, 78, 244
+	rotate: 90
+J_Arm_R_2
+	bounds: 1818, 1799, 178, 87
+J_Bag
+	bounds: 232, 1933, 45, 66
+	rotate: 90
+J_Body_1
+	bounds: 1816, 1516, 172, 156
+	offsets: 3, 4, 175, 160
+J_Body_2
+	bounds: 846, 753, 244, 350
+	rotate: 90
+J_Body_3
+	bounds: 390, 1733, 152, 108
+	offsets: 0, 1, 152, 109
+J_Cape
+	bounds: 393, 1, 447, 584
+	rotate: 90
+J_Cape_Ac
+	bounds: 1405, 1808, 83, 138
+	rotate: 90
+J_Eye
+	bounds: 404, 1974, 54, 22
+J_Hair
+	bounds: 168, 1864, 83, 68
+J_Head
+	bounds: 1096, 1820, 84, 97
+	offsets: 4, 0, 88, 98
+	rotate: 90
+J_Leg_L
+	bounds: 1062, 1699, 108, 462
+	rotate: 90
+J_Leg_R
+	bounds: 1420, 1526, 148, 395
+	rotate: 90
+J_Line_1
+	bounds: 636, 1972, 24, 83
+	offsets: 0, 4, 24, 87
+	rotate: 90
+J_Line_2
+	bounds: 1067, 1964, 32, 60
+	rotate: 90
+J_Mouth
+	bounds: 103, 1982, 22, 14
+J_Nose
+	bounds: 262, 1979, 17, 18
+	rotate: 90
+J_Weapon
+	bounds: 321, 1059, 192, 350
+	rotate: 90
+J_Weapon_Ac
+	bounds: 299, 1928, 54, 47
+Light_1
+	bounds: 263, 1747, 102, 126
+	rotate: 90
+Light_2
+	bounds: 252, 1859, 68, 98
+	rotate: 90
+Light_3
+	bounds: 1194, 1815, 82, 124
+	offsets: 0, 29, 82, 153
+	rotate: 90
+Particle_2_1
+	bounds: 892, 1967, 38, 29
+Particle_2_2
+	bounds: 126, 1982, 14, 34
+	rotate: 90
+Particle_2_3
+	bounds: 720, 1972, 26, 24
+Particle_2_4
+	bounds: 1, 1990, 6, 8
+	rotate: 90
+Particle_2_5
+	bounds: 281, 1979, 17, 19
+	rotate: 90
+Particle_2_6
+	bounds: 968, 1965, 64, 31
+Particle_2_7
+	bounds: 1128, 1964, 59, 32
+Particle_2_8
+	bounds: 32, 1988, 15, 8
+Particle_2_9
+	bounds: 459, 1974, 22, 33
+	rotate: 90
+Particle_3
+	bounds: 1275, 1960, 36, 38
+	rotate: 90
+Particle_4_1
+	bounds: 1319, 1813, 85, 84
+	offsets: 459, 0, 544, 260
+Particle_4_2
+	bounds: 1836, 1673, 126, 125
+	offsets: 349, 0, 544, 260
+Particle_4_3
+	bounds: 1442, 1892, 68, 64
+	offsets: 314, 0, 544, 260
+Particle_4_4
+	bounds: 1357, 1958, 44, 38
+	offsets: 283, 0, 544, 260
+Particle_4_5
+	bounds: 1, 1649, 129, 126
+	offsets: 164, 0, 544, 260
+Particle_4_6
+	bounds: 1511, 1892, 63, 127
+	offsets: 481, 133, 544, 260
+	rotate: 90
+Particle_4_7
+	bounds: 351, 1850, 98, 74
+	offsets: 287, 186, 544, 260
+Particle_4_8
+	bounds: 1525, 1678, 124, 138
+	offsets: 205, 122, 544, 260
+	rotate: 90
+Particle_5_1
+	bounds: 243, 1980, 16, 18
+	offsets: 488, 19, 544, 260
+	rotate: 90
+Particle_5_10
+	bounds: 857, 1968, 34, 28
+	offsets: 395, 73, 544, 260
+Particle_5_11
+	bounds: 493, 1974, 22, 22
+	offsets: 413, 39, 544, 260
+Particle_5_12
+	bounds: 1, 1944, 49, 43
+	offsets: 415, 49, 544, 260
+Particle_5_2
+	bounds: 1188, 1961, 35, 41
+	offsets: 487, 120, 544, 260
+	rotate: 90
+Particle_5_3
+	bounds: 161, 1982, 17, 14
+	offsets: 510, 154, 544, 260
+Particle_5_4
+	bounds: 48, 1988, 9, 8
+	offsets: 524, 166, 544, 260
+Particle_5_5
+	bounds: 58, 1986, 10, 10
+	offsets: 522, 172, 544, 260
+Particle_5_6
+	bounds: 301, 1977, 20, 19
+	offsets: 512, 194, 544, 260
+Particle_5_7
+	bounds: 88, 1983, 14, 13
+	offsets: 442, 187, 544, 260
+Particle_5_8
+	bounds: 200, 1981, 15, 15
+	offsets: 424, 182, 544, 260
+Particle_5_9
+	bounds: 382, 1975, 21, 21
+	offsets: 430, 149, 544, 260
+R_Ac
+	bounds: 664, 1575, 135, 386
+	offsets: 1, 0, 136, 386
+	rotate: 90
+R_Ac_1
+	bounds: 516, 1974, 22, 57
+	rotate: 90
+R_Ac_2
+	bounds: 1538, 1956, 40, 112
+	rotate: 90
+R_Ac_3
+	bounds: 953, 1909, 54, 148
+	rotate: 90
+R_Ac_4
+	bounds: 601, 1918, 53, 103
+	rotate: 90
+R_Ac_5
+	bounds: 1479, 1957, 39, 58
+	rotate: 90
+R_Ac_6
+	bounds: 485, 1252, 227, 166
+	offsets: 0, 1, 227, 167
+R_Arm_R
+	bounds: 1563, 355, 343, 478
+	rotate: 90
+R_Eye
+	bounds: 543, 1727, 114, 120
+	rotate: 90
+R_Fur_2
+	bounds: 1125, 392, 306, 437
+	rotate: 90
+R_Fur_3
+	bounds: 1, 1444, 288, 161
+R_Hair_1
+	bounds: 1235, 1550, 148, 184
+	rotate: 90
+R_Hair_2
+	bounds: 131, 1606, 239, 140
+R_Hair_3
+	bounds: 1, 1776, 89, 140
+	offsets: 0, 0, 89, 145
+	rotate: 90
+R_Head
+	bounds: 1197, 701, 296, 298
+	rotate: 90
+R_Mouth
+	bounds: 1639, 1889, 65, 76
+	rotate: 90
+Y_Arm_L
+	bounds: 664, 1716, 117, 134
+	rotate: 90
+Y_Arm_R
+	bounds: 669, 1834, 80, 181
+	offsets: 1, 3, 81, 184
+	rotate: 90
+Y_Body
+	bounds: 1413, 1361, 154, 530
+	rotate: 90
+Y_Cloth_1
+	bounds: 1544, 1803, 85, 135
+	offsets: 0, 0, 88, 138
+	rotate: 90
+Y_Cloth_2
+	bounds: 489, 1921, 52, 111
+	rotate: 90
+Y_Hair_F
+	bounds: 886, 1911, 66, 54
+	offsets: 0, 3, 66, 57
+Y_Head
+	bounds: 450, 1846, 74, 80
+	offsets: 4, 3, 107, 83
+	rotate: 90
+particle_1_1
+	bounds: 322, 1976, 20, 59
+	rotate: 90
+particle_1_10
+	bounds: 10, 1990, 10, 6
+particle_1_11
+	bounds: 816, 1969, 27, 40
+	rotate: 90
+particle_1_12
+	bounds: 1707, 1955, 48, 41
+particle_1_2
+	bounds: 1102, 1905, 55, 92
+	rotate: 90
+particle_1_3
+	bounds: 1314, 1959, 42, 37
+particle_1_4
+	bounds: 1814, 1954, 42, 80
+	rotate: 90
+particle_1_5
+	bounds: 1895, 1954, 48, 42
+particle_1_6
+	bounds: 179, 1982, 20, 14
+particle_1_7
+	bounds: 574, 1974, 22, 61
+	rotate: 90
+particle_1_8
+	bounds: 21, 1989, 10, 7
+particle_1_9
+	bounds: 1651, 1956, 55, 40
+
+rpg_group_2.png
+	size: 1523, 1167
+	filter: Linear, Linear
+	pma: true
+	scale: 0.4
+I_Cloth_1
+	bounds: 1, 153, 561, 664
+	rotate: 90
+R_Arm_L
+	bounds: 1, 715, 978, 451
+R_Body
+	bounds: 666, 1, 672, 802
+	rotate: 90
+R_Fur_1
+	bounds: 980, 674, 542, 492
