@@ -1,0 +1,144 @@
+ayeon_rpg.png
+	size: 2033, 1889
+	filter: Linear, Linear
+	scale: 0.32
+Arm_L
+	bounds: 573, 410, 347, 540
+Arm_R_2
+	bounds: 1444, 134, 220, 147
+Arm_R_Cloth_1
+	bounds: 1469, 949, 238, 428
+Arm_R_Cloth_2
+	bounds: 1708, 978, 180, 258
+	rotate: 90
+Body_1
+	bounds: 1444, 282, 338, 232
+	offsets: 0, 7, 338, 239
+Cane
+	bounds: 1, 1374, 1115, 514
+Cloth_1
+	bounds: 1117, 1378, 510, 614
+	offsets: 0, 5, 510, 634
+	rotate: 90
+Cloth_2
+	bounds: 1216, 391, 152, 81
+	rotate: 90
+Cloth_3
+	bounds: 1298, 290, 145, 705
+Cloth_4
+	bounds: 1, 2, 473, 490
+	rotate: 90
+Cloth_5
+	bounds: 1739, 604, 223, 373
+Cloth_6
+	bounds: 1444, 515, 294, 433
+Cloth_AC_1
+	bounds: 1739, 515, 40, 19
+Cloth_AC_2
+	bounds: 1708, 1286, 23, 36
+Eff
+	bounds: 1654, 54, 92, 76
+Eyeball_L
+	bounds: 1708, 958, 20, 19
+Eyeball_R
+	bounds: 2015, 1806, 20, 17
+	rotate: 90
+Eyebrow_L
+	bounds: 2015, 1827, 61, 10
+	rotate: 90
+Eyebrow_R
+	bounds: 492, 3, 49, 24
+Eyelash_L_1
+	bounds: 1739, 535, 68, 31
+	rotate: 90
+Eyelash_L_2
+	bounds: 1950, 65, 51, 24
+Eyelash_L_3
+	bounds: 1429, 166, 19, 13
+	rotate: 90
+Eyelash_R_1
+	bounds: 921, 416, 66, 29
+Eyelash_R_2
+	bounds: 555, 425, 50, 16
+	rotate: 90
+Eyelash_R_3
+	bounds: 1708, 1275, 16, 10
+Hair_1
+	bounds: 1554, 52, 81, 99
+	offsets: 0, 0, 89, 99
+	rotate: 90
+Hair_2
+	bounds: 1235, 228, 62, 162
+Hair_3
+	bounds: 1665, 131, 86, 150
+Hair_5
+	bounds: 1376, 54, 52, 131
+Hair_6
+	bounds: 1151, 19, 76, 89
+Hair_7
+	bounds: 1967, 941, 60, 217
+Hair_8
+	bounds: 1151, 109, 83, 281
+	offsets: 0, 0, 89, 281
+Hair_9
+	bounds: 1783, 188, 177, 415
+	offsets: 56, 0, 233, 415
+Hair_b_1
+	bounds: 921, 544, 376, 451
+Hair_b_2
+	bounds: 890, 996, 377, 578
+	rotate: 90
+Hand_L
+	bounds: 1429, 60, 124, 73
+Hat_1
+	bounds: 1, 951, 888, 422
+Hat_2
+	bounds: 921, 446, 294, 97
+Hat_Ac_1
+	bounds: 1752, 222, 59, 28
+	rotate: 90
+Hat_Ac_2
+	bounds: 492, 419, 62, 56
+Key_1
+	bounds: 1235, 1, 140, 184
+Key_2
+	bounds: 1235, 189, 38, 55
+	offsets: 0, 5, 40, 60
+	rotate: 90
+Key_Liught
+	bounds: 1950, 90, 82, 97
+	offsets: 1, 3, 85, 104
+Leg_L
+	bounds: 1732, 1159, 282, 729
+	offsets: 70, 0, 352, 729
+Leg_R
+	bounds: 492, 28, 381, 658
+	offsets: 0, 0, 430, 679
+	rotate: 90
+Mouth
+	bounds: 1376, 1, 52, 27
+	rotate: 90
+Mouth_2
+	bounds: 1708, 1323, 54, 23
+	rotate: 90
+Neck_Ac
+	bounds: 1444, 959, 20, 36
+Nose
+	bounds: 1747, 124, 4, 6
+Stone
+	bounds: 1298, 186, 145, 103
+	offsets: 2, 0, 147, 103
+White_L
+	bounds: 1404, 6, 47, 19
+	offsets: 1, 0, 48, 28
+	rotate: 90
+White_R
+	bounds: 890, 951, 44, 21
+	offsets: 16, 4, 66, 37
+	rotate: 90
+head
+	bounds: 1752, 25, 162, 197
+	offsets: 25, 0, 213, 197
+	rotate: 90
+magic pattern
+	bounds: 1, 476, 571, 474
