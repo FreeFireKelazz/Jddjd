@@ -1,0 +1,327 @@
+hari_rpg.png
+	size: 2044, 1810
+	filter: Linear, Linear
+	scale: 0.3
+Arm_Cloth_L_1
+	bounds: 1477, 1071, 356, 210
+Arm_Cloth_L_2
+	bounds: 788, 1188, 352, 165
+Arm_Cloth_R_1
+	bounds: 849, 598, 432, 314
+Arm_Cloth_R_2
+	bounds: 1, 850, 277, 263
+Arm_L_1
+	bounds: 578, 1206, 209, 165
+Arm_L_2
+	bounds: 186, 1303, 136, 165
+	offsets: 25, 0, 161, 312
+	rotate: 90
+Arm_R_1
+	bounds: 1, 1114, 188, 312
+	rotate: 90
+Arm_R_2
+	bounds: 1622, 1428, 107, 149
+	rotate: 90
+Body_1
+	bounds: 1282, 425, 378, 342
+Body_2
+	bounds: 1680, 699, 338, 371
+Cloth_B_1
+	bounds: 1341, 768, 302, 338
+	rotate: 90
+Cloth_B_2
+	bounds: 314, 997, 590, 190
+Doll_L_Arm_L_1
+	bounds: 1383, 1715, 137, 50
+Doll_L_Arm_L_2
+	bounds: 1521, 1713, 52, 132
+	rotate: 90
+Doll_L_Arm_R_1
+	bounds: 1563, 1540, 89, 103
+	offsets: 0, 4, 89, 107
+	rotate: 90
+Doll_L_Arm_R_2
+	bounds: 793, 1663, 136, 71
+Doll_L_Body_1
+	bounds: 1366, 1475, 127, 102
+Doll_L_Body_2
+	bounds: 1484, 1291, 136, 206
+	rotate: 90
+Doll_L_Foot_L
+	bounds: 1888, 1701, 54, 122
+	rotate: 90
+Doll_L_Foot_R
+	bounds: 400, 1683, 67, 97
+	rotate: 90
+Doll_L_Hand_L
+	bounds: 1053, 1727, 78, 44
+Doll_L_Hand_R
+	bounds: 948, 1729, 42, 104
+	rotate: 90
+Doll_L_Head
+	bounds: 1772, 1426, 109, 141
+	rotate: 90
+Doll_L_Leg_L_1
+	bounds: 1576, 1630, 77, 142
+	rotate: 90
+Doll_L_Leg_L_2
+	bounds: 1336, 1346, 128, 147
+	rotate: 90
+Doll_L_Leg_R_1
+	bounds: 82, 1690, 62, 148
+	rotate: 90
+Doll_L_Leg_R_2
+	bounds: 352, 1258, 140, 225
+	offsets: 0, 17, 140, 242
+	rotate: 90
+Doll_R_Arm_L_1
+	bounds: 647, 1585, 131, 85
+Doll_R_Arm_L_2
+	bounds: 856, 1735, 36, 91
+	rotate: 90
+Doll_R_Arm_R_1
+	bounds: 764, 1481, 113, 96
+Doll_R_Arm_R_2
+	bounds: 1935, 1517, 98, 99
+	rotate: 90
+Doll_R_Body_1
+	bounds: 1, 1311, 128, 184
+	rotate: 90
+Doll_R_Body_2
+	bounds: 878, 1477, 125, 100
+Doll_R_Foot_L
+	bounds: 1, 1693, 80, 60
+Doll_R_Foot_R
+	bounds: 1917, 1616, 84, 97
+	rotate: 90
+Doll_R_Hand_L
+	bounds: 317, 1686, 65, 82
+	rotate: 90
+Doll_R_Hand_R
+	bounds: 572, 1742, 35, 68
+	rotate: 90
+Doll_R_Head
+	bounds: 494, 1399, 115, 130
+Doll_R_Leg_L_1
+	bounds: 610, 1372, 108, 177
+	rotate: 90
+Doll_R_Leg_L_2
+	bounds: 1719, 1621, 83, 91
+	rotate: 90
+Doll_R_Leg_R_1
+	bounds: 788, 1366, 110, 166
+	rotate: 90
+Doll_R_Leg_R_2
+	bounds: 498, 1676, 65, 213
+	rotate: 90
+Eyeball_L
+	bounds: 1985, 1786, 24, 23
+Eyeball_L_2
+	bounds: 2010, 1786, 24, 23
+Eyeball_R
+	bounds: 793, 1776, 28, 23
+Eyeball_R_2
+	bounds: 822, 1776, 28, 23
+Eyebrow_L
+	bounds: 1614, 1790, 45, 19
+Eyebrow_R
+	bounds: 167, 1753, 59, 30
+	offsets: 2, 3, 61, 33
+Eyelash_L_1
+	bounds: 411, 1751, 51, 32
+	offsets: 0, 0, 51, 34
+Eyelash_L_2
+	bounds: 277, 1752, 36, 31
+	offsets: 0, 0, 37, 31
+Eyelash_L_3
+	bounds: 1, 1801, 8, 16
+	rotate: 90
+Eyelash_R_1
+	bounds: 463, 1751, 62, 32
+	offsets: 5, 0, 67, 32
+Eyelash_R_2
+	bounds: 851, 1776, 53, 23
+Eyelash_R_3
+	bounds: 18, 1801, 15, 8
+Eyelid_L
+	bounds: 1303, 1767, 38, 26
+Eyelid_R
+	bounds: 1980, 1756, 50, 29
+Finger_L_1
+	bounds: 712, 1671, 68, 80
+	rotate: 90
+Finger_L_2
+	bounds: 314, 1752, 31, 96
+	rotate: 90
+Finger_L_3
+	bounds: 1713, 1708, 57, 68
+	rotate: 90
+Finger_L_4
+	bounds: 729, 1740, 56, 37
+Finger_R_1
+	bounds: 231, 1687, 64, 85
+	rotate: 90
+Finger_R_2
+	bounds: 1285, 1721, 97, 45
+Finger_R_3
+	bounds: 641, 1742, 87, 35
+Finger_R_4
+	bounds: 1132, 1727, 62, 44
+Flower_1
+	bounds: 1812, 1759, 28, 32
+	rotate: 90
+Flower_10
+	bounds: 526, 1743, 45, 34
+Flower_11
+	bounds: 1660, 1789, 51, 20
+Flower_2
+	bounds: 1654, 1712, 53, 58
+	rotate: 90
+Flower_3
+	bounds: 932, 1795, 33, 14
+Flower_4
+	bounds: 1515, 1793, 25, 16
+Flower_5
+	bounds: 1955, 1787, 29, 22
+Flower_6
+	bounds: 1541, 1792, 29, 17
+Flower_7
+	bounds: 1, 1754, 48, 29
+Flower_8
+	bounds: 1845, 1759, 64, 28
+Flower_9
+	bounds: 1592, 1791, 21, 18
+Hair_1
+	bounds: 363, 1436, 104, 130
+	rotate: 90
+Hair_2
+	bounds: 610, 1495, 89, 153
+	rotate: 90
+Hair_3
+	bounds: 1691, 1282, 150, 143
+Hair_4
+	bounds: 955, 1354, 122, 380
+	rotate: 90
+Hand_L
+	bounds: 1914, 1406, 129, 110
+Hand_R
+	bounds: 1494, 1433, 127, 106
+Head
+	bounds: 1842, 1223, 182, 186
+	rotate: 90
+Horn_L
+	bounds: 1811, 1617, 83, 105
+	rotate: 90
+Horn_R
+	bounds: 517, 1530, 90, 92
+	rotate: 90
+Leg_L_1
+	bounds: 905, 913, 254, 435
+	rotate: 90
+Leg_L_2
+	bounds: 1034, 1, 423, 744
+	rotate: 90
+Leg_R_1
+	bounds: 279, 686, 310, 569
+	rotate: 90
+Leg_R_2
+	bounds: 497, 204, 536, 393
+	offsets: 0, 54, 536, 447
+Line_L_1
+	bounds: 905, 1772, 21, 397
+	rotate: 90
+Line_L_1_shine
+	bounds: 1414, 1766, 21, 397
+	rotate: 90
+Line_L_2
+	bounds: 966, 1794, 15, 548
+	rotate: 90
+Line_L_2_shine
+	bounds: 1, 1784, 15, 548
+	rotate: 90
+Line_L_3
+	bounds: 779, 1578, 79, 515
+	rotate: 90
+Line_L_3_shine
+	bounds: 1, 1541, 79, 515
+	rotate: 90
+Line_L_4
+	bounds: 1004, 1477, 100, 361
+	rotate: 90
+Line_L_4_shine
+	bounds: 1, 1440, 100, 361
+	rotate: 90
+Line_R_1
+	bounds: 1295, 1578, 79, 267
+	rotate: 90
+Line_R_1_shine
+	bounds: 1667, 1536, 79, 267
+	rotate: 90
+Line_R_2
+	bounds: 34, 1800, 9, 439
+	rotate: 90
+Line_R_2_shine
+	bounds: 474, 1800, 9, 439
+	rotate: 90
+Line_R_3
+	bounds: 1712, 1788, 21, 242
+	rotate: 90
+Line_R_3_shine
+	bounds: 550, 1778, 21, 242
+	rotate: 90
+Line_R_4
+	bounds: 930, 1658, 54, 645
+	rotate: 90
+Line_R_4_shine
+	bounds: 1, 1621, 54, 645
+	rotate: 90
+Mouth
+	bounds: 1571, 1792, 20, 17
+Nose
+	bounds: 914, 1796, 13, 17
+	rotate: 90
+Ribbon_L_1
+	bounds: 786, 1740, 35, 69
+	rotate: 90
+Ribbon_L_2
+	bounds: 1910, 1758, 28, 69
+	offsets: 0, 0, 31, 69
+	rotate: 90
+Ribbon_L_3
+	bounds: 1782, 1705, 53, 105
+	rotate: 90
+Ribbon_R_1
+	bounds: 1342, 1767, 26, 71
+	rotate: 90
+Ribbon_R_2
+	bounds: 50, 1754, 29, 77
+	offsets: 3, 0, 32, 77
+	rotate: 90
+Ribbon_R_3
+	bounds: 1195, 1727, 44, 89
+	rotate: 90
+Skirt_1
+	bounds: 1, 342, 495, 343
+Skirt_2
+	bounds: 1141, 1168, 335, 177
+White_L
+	bounds: 128, 1754, 38, 29
+	offsets: 0, 0, 39, 29
+White_R
+	bounds: 227, 1753, 49, 30
+
+hari_rpg_2.png
+	size: 1289, 1242
+	filter: Linear, Linear
+	scale: 0.3
+Hair_B
+	bounds: 751, 58, 602, 461
+	rotate: 90
+veil_1
+	bounds: 1, 462, 749, 779
+	offsets: 0, 0, 749, 922
+veil_2
+	bounds: 751, 661, 580, 537
+	rotate: 90
+veil_B
+	bounds: 1, 1, 639, 460
