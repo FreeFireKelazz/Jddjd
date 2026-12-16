@@ -1,0 +1,242 @@
+jaehyun_rpg.png
+	size: 2045, 1843
+	filter: Linear, Linear
+	scale: 0.53
+Arm_Cloth_R_1
+	bounds: 1386, 1331, 201, 236
+	offsets: 0, 2, 201, 238
+	rotate: 90
+Arm_Cloth_R_2
+	bounds: 556, 1627, 188, 108
+	offsets: 0, 5, 188, 113
+Arm_L_1
+	bounds: 881, 1609, 116, 197
+	offsets: 71, 48, 187, 245
+	rotate: 90
+Arm_L_2
+	bounds: 1, 1505, 145, 386
+	offsets: 3, 0, 148, 386
+	rotate: 90
+Arm_R_1
+	bounds: 1609, 1533, 149, 214
+	rotate: 90
+Arm_R_2
+	bounds: 388, 1477, 149, 246
+	offsets: 0, 78, 179, 324
+	rotate: 90
+Bag_Body
+	bounds: 884, 1416, 236, 169
+Bag_Line
+	bounds: 1, 1767, 285, 59
+Belt_1
+	bounds: 635, 1446, 162, 248
+	rotate: 90
+Belt_3
+	bounds: 280, 1265, 211, 236
+	rotate: 90
+Body_1
+	bounds: 497, 1, 432, 629
+	offsets: 15, 8, 447, 644
+	rotate: 90
+Body_2
+	bounds: 1481, 1701, 192, 97
+	offsets: 0, 9, 192, 106
+Cape_1_2
+	bounds: 720, 835, 651, 299
+	offsets: 0, 7, 651, 306
+Cape_1_3
+	bounds: 1557, 980, 463, 304
+Cape_2
+	bounds: 1, 140, 495, 427
+Cape_3
+	bounds: 652, 434, 670, 400
+Cape_4
+	bounds: 1, 568, 650, 388
+Cara
+	bounds: 769, 1192, 332, 223
+	offsets: 15, 21, 347, 244
+Cloth_Ac_1
+	bounds: 1079, 1586, 138, 131
+Cloth_Ac_2
+	bounds: 1713, 1789, 53, 154
+	rotate: 90
+Eff_1
+	bounds: 1563, 1799, 43, 56
+	rotate: 90
+Eff_10
+	bounds: 1372, 596, 440, 383
+Eff_2
+	bounds: 1620, 1799, 92, 43
+Eff_3
+	bounds: 367, 1757, 85, 68
+Eff_4
+	bounds: 505, 1823, 36, 19
+Eff_5
+	bounds: 1218, 1576, 134, 131
+Eff_6
+	bounds: 1323, 176, 462, 419
+Eff_8
+	bounds: 517, 1226, 251, 219
+Eyeball_L
+	bounds: 221, 1828, 19, 14
+Eyeball_R
+	bounds: 113, 1829, 21, 13
+Eyebrow_L
+	bounds: 1066, 1809, 45, 33
+Eyebrow_R
+	bounds: 762, 1812, 59, 30
+Eyelash_L_1
+	bounds: 822, 1812, 42, 30
+Eyelash_L_2
+	bounds: 135, 1829, 30, 13
+Eyelash_L_3
+	bounds: 260, 1827, 15, 16
+	rotate: 90
+Eyelash_R_1
+	bounds: 569, 1822, 54, 20
+Eyelash_R_2
+	bounds: 65, 1831, 33, 11
+	offsets: 0, 2, 33, 13
+Eyelash_R_3
+	bounds: 241, 1828, 18, 14
+Hair_1
+	bounds: 1934, 1780, 62, 98
+	offsets: 0, 3, 62, 101
+	rotate: 90
+Hair_2
+	bounds: 1385, 1801, 41, 129
+	rotate: 90
+Hair_3
+	bounds: 1674, 1687, 106, 101
+Hair_4
+	bounds: 453, 1747, 75, 115
+	rotate: 90
+Hair_5
+	bounds: 745, 1614, 116, 135
+	rotate: 90
+Hair_6
+	bounds: 218, 1651, 105, 170
+	rotate: 90
+Hair_7
+	bounds: 1283, 1802, 101, 40
+Hair_B
+	bounds: 1, 1303, 278, 201
+	offsets: 0, 13, 278, 214
+Hand_R
+	bounds: 1781, 1683, 102, 134
+	rotate: 90
+Head
+	bounds: 1824, 1496, 174, 194
+	rotate: 90
+Leaf_1
+	bounds: 569, 1736, 79, 181
+	rotate: 90
+Leaf_10
+	bounds: 1916, 1671, 108, 128
+	rotate: 90
+Leaf_11
+	bounds: 865, 1812, 34, 30
+Leaf_12
+	bounds: 99, 1830, 12, 13
+	rotate: 90
+Leaf_13
+	bounds: 1004, 1811, 31, 61
+	rotate: 90
+Leaf_14
+	bounds: 277, 1827, 22, 15
+Leaf_15
+	bounds: 542, 1823, 19, 26
+	rotate: 90
+Leaf_2
+	bounds: 1228, 1708, 155, 93
+Leaf_3
+	bounds: 1213, 1804, 38, 69
+	rotate: 90
+Leaf_4
+	bounds: 900, 1812, 30, 103
+	rotate: 90
+Leaf_5
+	bounds: 923, 1726, 82, 155
+	rotate: 90
+Leaf_6
+	bounds: 1515, 1800, 42, 47
+	rotate: 90
+Leaf_7
+	bounds: 1112, 1809, 100, 33
+Leaf_8
+	bounds: 624, 1819, 23, 26
+	rotate: 90
+Leaf_9
+	bounds: 166, 1829, 13, 15
+	rotate: 90
+Mouth
+	bounds: 1, 1834, 32, 8
+Nose
+	bounds: 34, 1832, 10, 30
+	rotate: 90
+Shadow
+	bounds: 287, 1761, 79, 64
+Shoe_Ribbon_1_1
+	bounds: 1868, 1786, 56, 65
+	rotate: 90
+Shoe_Ribbon_1_2
+	bounds: 651, 1816, 26, 110
+	rotate: 90
+Shoe_Ribbon_2_1
+	bounds: 1384, 1707, 93, 96
+	offsets: 19, 59, 112, 155
+	rotate: 90
+Shoe_Ribbon_2_2
+	bounds: 1079, 1718, 85, 148
+	rotate: 90
+Shoe_Ribbon_2_3
+	bounds: 300, 1826, 16, 171
+	offsets: 2, 0, 18, 171
+	rotate: 90
+Smoke_1
+	bounds: 1353, 1555, 255, 145
+Smoke_2
+	bounds: 1121, 1363, 264, 191
+	offsets: 0, 0, 307, 197
+Smoke_3
+	bounds: 1623, 1285, 210, 374
+	offsets: 0, 0, 490, 374
+	rotate: 90
+Smoke_4
+	bounds: 389, 1637, 109, 166
+	rotate: 90
+Sword_1
+	bounds: 1, 957, 268, 718
+	offsets: 0, 92, 282, 810
+	rotate: 90
+Sword_1_2
+	bounds: 1, 1663, 103, 216
+	offsets: 7, 0, 110, 216
+	rotate: 90
+Sword_2
+	bounds: 1102, 1135, 454, 195
+Sword_3
+	bounds: 751, 1731, 80, 171
+	offsets: 235, 0, 315, 861
+	rotate: 90
+White_L
+	bounds: 472, 1825, 32, 17
+White_R
+	bounds: 182, 1829, 38, 13
+
+jaehyun_rpg_2.png
+	size: 1875, 1945
+	filter: Linear, Linear
+	scale: 0.53
+Belt_2
+	bounds: 1249, 552, 574, 625
+	offsets: 0, 2, 574, 627
+	rotate: 90
+Cape_1
+	bounds: 1, 121, 1247, 755
+Eff_7
+	bounds: 1249, 1, 611, 550
+Eff_9
+	bounds: 903, 1127, 948, 817
+Leg
+	bounds: 1, 877, 901, 1067
