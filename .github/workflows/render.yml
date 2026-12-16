@@ -32,9 +32,9 @@ on:
         required: false
         default: "60"
       shards:
-        description: "Jumlah runner paralel buat render frame"
+        description: "Jumlah runner paralel untuk pixel-bounds scan dan render frame (maksimal 6)"
         required: false
-        default: "4"
+        default: "6"
       crf:
         description: "Kualitas video (0=lossless besar, 18=nyaris lossless, 23=seimbang, 28=lebih kecil)"
         required: false
@@ -63,6 +63,14 @@ on:
         description: "'dynamic' = scan semua frame, tidak pernah kepotong (default). 'game' = pakai bounds statis dari skeleton.json, persis kayak game asli (lebih cepat, bisa kepotong kalau pose keluar kotak)."
         required: false
         default: "dynamic"
+      bounds_alpha_threshold:
+        description: "Ambang alpha pixel untuk bounds (0-255; default 16). Nilai lebih tinggi memangkas pixel transparan samar lebih agresif."
+        required: false
+        default: "16"
+      bounds_padding:
+        description: "Padding tambahan bounds dalam pixel (default 4)."
+        required: false
+        default: "4"
       lock_bone_translate:
         description: "Nama bone yang translate-nya mau dikunci ke setup pose (rest position), pisahkan koma kalau lebih dari satu. Contoh: Root  atau  Root,BoneLain. Kosongkan kalau tidak perlu."
         required: false
@@ -176,7 +184,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -231,6 +239,8 @@ jobs:
           EXTRA_DURATION: ${{ github.event.inputs.extra_duration }}
           FPS: ${{ github.event.inputs.fps }}
           LOCK_BONE_TRANSLATE: ${{ github.event.inputs.lock_bone_translate }}
+          BOUNDS_ALPHA_THRESHOLD: ${{ github.event.inputs.bounds_alpha_threshold }}
+          BOUNDS_PADDING: ${{ github.event.inputs.bounds_padding }}
         run: node render_mp4.js
       - uses: actions/upload-artifact@v4
         if: ${{ matrix.shard < fromJSON(github.event.inputs.shards) }}
@@ -293,7 +303,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

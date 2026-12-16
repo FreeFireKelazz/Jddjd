@@ -611,10 +611,13 @@ function snapshotPixels(ck, surface, width, height) {
 }
 
 function unionVisiblePixels(union, pixels, width, height) {
+    // Abaikan pixel dengan alpha terlalu tipis agar bounds lebih dekat ke
+    // area yang benar-benar terlihat. Default 16/255 (~6.3%).
+    const alphaThreshold = Math.max(0, Math.min(255, Number(process.env.BOUNDS_ALPHA_THRESHOLD ?? 16)));
     for (let y = 0; y < height; y++) {
         const row = y * width * 4;
         for (let x = 0; x < width; x++) {
-            if (pixels[row + x * 4 + 3] > 0) {
+            if (pixels[row + x * 4 + 3] >= alphaThreshold) {
                 if (x < union.minX) union.minX = x;
                 if (y < union.minY) union.minY = y;
                 if (x > union.maxX) union.maxX = x;
@@ -759,7 +762,7 @@ async function computeFinalBounds(ck, skeletonData, sequence, totalFrames, rende
     console.log("  Downscaled bounds scan (cepat) lalu dikonversi balik ke resolusi penuh");
 
     const DOWNSCALE = Number(process.env.BOUNDS_DOWNSCALE || 4);
-    const PAD_EXTRA = Number(process.env.BOUNDS_PADDING || 16);
+    const PAD_EXTRA = Number(process.env.BOUNDS_PADDING ?? 4);
 
     const smallW = Math.max(1, Math.ceil(safe.width / DOWNSCALE));
     const smallH = Math.max(1, Math.ceil(safe.height / DOWNSCALE));
@@ -953,7 +956,7 @@ async function runBoundsMergeMode() {
     }
 
     const DOWNSCALE = Number(process.env.BOUNDS_DOWNSCALE || 4);
-    const PAD_EXTRA = Number(process.env.BOUNDS_PADDING || 16);
+    const PAD_EXTRA = Number(process.env.BOUNDS_PADDING ?? 4);
 
     const pixelUnion = {
         minX: Math.max(0, Math.floor(smallUnion.minX * DOWNSCALE) - PAD_EXTRA),
